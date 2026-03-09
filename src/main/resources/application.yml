@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:3306/mariadb?allowPublicKeyRetrieval=true&useSSL=false
+    username: appuser
+    password: 0000
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  liquibase:
+    enabled: false
+  flyway:
+    enabled: true
